@@ -24,7 +24,11 @@ Create a `.env` file in the project root with your API keys:
 
 ```bash
 GROQ_API_KEY=your_actual_groq_api_key_here
+GOOGLE_API_KEY=your_actual_google_api_key_here
+GOOGLE_SEARCH_ENGINE_ID=your_search_engine_id_here
 ```
+
+**Note**: See `GOOGLE_API_SETUP.md` for detailed instructions on setting up Google Custom Search API.
 
 ### 3. Run the Application
 

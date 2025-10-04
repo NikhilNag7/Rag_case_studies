@@ -14,8 +14,9 @@ Configuration for enhanced citation system with Google Custom Search
 # 7. Get the Search Engine ID
 
 # Your actual API credentials
-GOOGLE_API_KEY = "REMOVED_API_KEY"
-GOOGLE_SEARCH_ENGINE_ID = "570b24c778c6142c4"
+import os
+GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY", "your_google_api_key_here")
+GOOGLE_SEARCH_ENGINE_ID = os.getenv("GOOGLE_SEARCH_ENGINE_ID", "your_search_engine_id_here")
 
 # Search Configuration
 SEARCH_SETTINGS = {
